@@ -1,0 +1,22 @@
+# Binaries are published as GitHub Release assets, never committed.
+# (GitHub rejects files >100 MB; these zips are 240-400 MB each.)
+release/phoenix/
+release/installer/
+release/vencord/
+release/SHA256SUMS.txt
+release/logs/
+
+# Build outputs / dependency caches
+Vencord/
+DiscordPhoenixPatcher/
+node_modules/
+.gocache/
+.gopath/
+Installer/.gocache/
+Installer/.gopath/
+Installer/build/
+build/
+dist/
+.DS_Store
+*.exe
+*.dmg

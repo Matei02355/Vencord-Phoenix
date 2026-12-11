@@ -1,0 +1,9 @@
+vencordinstaller
+*.exe
+*.syso
+*.old
+build
+.DS_Store
+.gocache/
+.gopath/
+build/
