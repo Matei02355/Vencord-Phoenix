@@ -20,3 +20,8 @@ dist/
 .DS_Store
 *.exe
 *.dmg
+
+# Dev bundles ship as Release assets too
+dev/dist-desktop/
+dev/dist-web/
+dev/*.zip
